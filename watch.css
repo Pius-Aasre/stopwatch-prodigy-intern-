@@ -1,0 +1,107 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(120deg, #1e3c72, #2a5298);
+  color: white;
+}
+
+/* Wrapper */
+.wrapper {
+  text-align: center;
+  width: 100%;
+  max-width: 450px;
+  padding: 20px;
+}
+
+.app-title {
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* Stopwatch Card */
+.stopwatch-card {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 30px;
+  border-radius: 20px;
+  backdrop-filter: blur(15px);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.stopwatch-card:hover {
+  transform: translateY(-5px);
+}
+
+.time-display {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+  transition: all 0.2s ease;
+}
+
+.btn.start { background: #4CAF50; }
+.btn.pause { background: #FFC107; }
+.btn.reset { background: #F44336; }
+.btn.lap { background: #2196F3; }
+
+.btn:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+
+/* Laps Section */
+.laps-section {
+  text-align: left;
+}
+
+.laps-section h2 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #fff;
+}
+
+.lap-list {
+  list-style: none;
+  max-height: 200px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+.lap-list li {
+  padding: 5px 10px;
+  background: rgba(255, 255, 255, 0.1);
+  margin-bottom: 5px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+}
